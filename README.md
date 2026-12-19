@@ -11,6 +11,7 @@ Technology Stack
 Project Structure
 
 stockmate/
+
 ├── client/
 ├── server/
 ├── README.md
